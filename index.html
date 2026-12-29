@@ -1,222 +1,34 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DESIGN & BUILD | دزاين & بيلد</title>
-
-<style>
-*{box-sizing:border-box}
-body{
-margin:0;
-font-family:Arial,Tahoma,sans-serif;
-background:#101010;
-color:#eee;
-line-height:1.9;
-}
-header{
-background:#080808;
-padding:22px 8%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-border-bottom:1px solid #a88b51;
-flex-wrap:wrap;
-}
-.logo{
-font-size:27px;
-font-weight:bold;
-color:#c5a66b;
-direction:ltr;
-}
-.logo span{color:white}
-nav a{
-color:#ddd;
-text-decoration:none;
-margin:0 12px;
-font-size:14px;
-}
-.hero{
-text-align:center;
-padding:100px 20px;
-background:linear-gradient(135deg,#171717,#292929,#111);
-}
-.hero h1{
-font-size:45px;
-color:#c5a66b;
-direction:ltr;
-}
-.hero h2{font-size:25px}
-.hero p{color:#bbb;max-width:700px;margin:auto}
-.btn{
-display:inline-block;
-background:#b89a61;
-color:#111;
-padding:12px 30px;
-margin-top:25px;
-text-decoration:none;
-border-radius:4px;
-font-weight:bold;
-}
-section{padding:65px 9%}
-.title{
-text-align:center;
-color:#c5a66b;
-font-size:30px;
-margin-bottom:35px;
-}
-.about{
-text-align:center;
-max-width:900px;
-margin:auto;
-color:#ccc;
-}
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:20px;
-}
-.card{
-background:#1d1d1d;
-border:1px solid #393939;
-padding:25px;
-text-align:center;
-border-radius:6px;
-}
-.card h3{color:#c5a66b}
-.card p{color:#bbb}
-.projects{
-background:#191919;
-}
-.project{
-background:#242424;
-padding:30px;
-border-right:3px solid #c5a66b;
-margin-bottom:18px;
-}
-.contact{text-align:center}
-.phone{
-display:block;
-color:#c5a66b;
-font-size:21px;
-text-decoration:none;
-margin:12px;
-direction:ltr;
-}
-footer{
-background:#080808;
-text-align:center;
-padding:25px;
-color:#888;
-border-top:1px solid #a88b51;
-}
-@media(max-width:600px){
-.hero h1{font-size:30px}
-.hero h2{font-size:20px}
-header{justify-content:center;gap:12px}
-nav{text-align:center}
-nav a{margin:5px}
-section{padding:45px 6%}
-}
-</style>
-</head>
-
-<body>
-
-<header>
-<div class="logo">DESIGN <span>&</span> BUILD</div>
-<nav>
-<a href="#about">من نحن</a>
-<a href="#services">خدماتنا</a>
-<a href="#projects">مشاريعنا</a>
-<a href="#contact">اتصل بنا</a>
-</nav>
-</header>
-
-<div class="hero">
-<h1>DESIGN & BUILD</h1>
-<h2>دزاين & بيلد</h2>
-<p>
-نحو رؤية هندسية متكاملة تجمع بين الإبداع في التصميم
-والتميز في التنفيذ وجودة البناء.
-</p>
-<a href="#services" class="btn">اكتشف خدماتنا</a>
-</div>
-
-<section id="about">
-<h2 class="title">من نحن</h2>
-<div class="about">
-<p>
-DESIGN & BUILD شركة متخصصة في مجالات التصميم الهندسي
-والإنشاءات والتصميم الداخلي، نسعى إلى تقديم حلول متكاملة
-تجمع بين الرؤية المعمارية والجودة الهندسية والاهتمام بالتفاصيل.
-</p>
-</div>
-</section>
-
-<section id="services">
-<h2 class="title">خدماتنا</h2>
-<div class="cards">
-
-<div class="card">
-<h3>التصميم الهندسي</h3>
-<p>التصاميم المعمارية والهندسية وإعداد المخططات.</p>
-</div>
-
-<div class="card">
-<h3>المقاولات والإنشاءات</h3>
-<p>أعمال البناء والتنفيذ والتطوير الإنشائي.</p>
-</div>
-
-<div class="card">
-<h3>التصميم الداخلي</h3>
-<p>تصميم المساحات الداخلية وتنسيق التفاصيل والتشطيبات.</p>
-</div>
-
-<div class="card">
-<h3>محطات الوقود</h3>
-<p>تصميم وتطوير محطات الوقود والهياكل والمظلات والواجهات والتشطيبات.</p>
-</div>
-
-</div>
-</section>
-
-<section id="projects" class="projects">
-<h2 class="title">مجالات المشاريع</h2>
-
-<div class="project">
-<h3>محطات الوقود</h3>
-<p>حلول تصميمية وهندسية لمحطات الوقود تشمل المظلات والهياكل المعدنية والواجهات.</p>
-</div>
-
-<div class="project">
-<h3>المشاريع الإنشائية</h3>
-<p>التصميم والتطوير وأعمال البناء والتشطيبات.</p>
-</div>
-
-<div class="project">
-<h3>التصميم الداخلي</h3>
-<p>تصميم وتنسيق المساحات الداخلية وفق متطلبات المشروع.</p>
-</div>
-
-</section>
-
-<section id="contact" class="contact">
-<h2 class="title">تواصل معنا</h2>
-<p>يسعدنا استقبال استفساراتكم والتواصل معكم.</p>
-
-<a class="phone" href="tel:0554985185">0554985185</a>
-<a class="phone" href="tel:0569695445">0569695445</a>
-<a class="phone" href="tel:0549867294">0549867294</a>
-
-<a class="btn" href="https://wa.me/966554985185">تواصل عبر واتساب</a>
-</section>
-
-<footer>
-DESIGN & BUILD
-<br>
-جميع الحقوق محفوظة © 2026
-</footer>
-
-</body>
-</html>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ديزاين &amp; بيلد | مقاولات عامة</title><meta name="description" content="ديزاين & بيلد شركة مقاولات عامة، تقدم حلولاً متكاملة في التصميم والتنفيذ للمشاريع السكنية والتجارية والصناعية."><link rel="icon" href="assets/mark.png"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet"><style>.sh{display:grid;grid-template-columns:1fr 1fr;gap:16px}figure img{width:100%;aspect-ratio:1;object-fit:cover;display:block}figcaption{padding-top:6px;font-weight:700}.cls{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}.cl{background:#f3f3f2;border-top:3px solid #c2822f;padding:18px 8px;text-align:center;font-weight:700}@media screen and (max-width:760px){.sh{grid-template-columns:1fr}.cls{grid-template-columns:1fr 1fr}}:root{--o:#c2822f;--g:#4a4a4e;--l:#f3f3f2}*{box-sizing:border-box;margin:0;padding:0}ul{list-style:none}li:before{content:"";display:inline-block;width:8px;height:9px;background:var(--o);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);margin-left:9px}html{scroll-behavior:smooth;scroll-padding-top:80px}body{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;color:var(--g);line-height:1.8}a{text-decoration:none;color:inherit}img{max-width:100%}.w{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid #eee;z-index:5}header .w{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:10px 0}header img{height:64px;display:block}nav{display:flex;gap:26px}summary{display:none}#languageToggle{font:inherit;border-radius:3px}
+.hero{display:grid;grid-template-columns:1fr 1.25fr;gap:40px;align-items:center;padding:56px 0}h1{font-size:clamp(34px,5vw,58px);line-height:1.35}.hero p{margin:16px 0 26px;font-size:18px}
+.b{display:inline-block;background:var(--o);color:#fff;padding:11px 24px;font-weight:700;margin-left:10px}.b.a{background:var(--g)}
+section{padding:60px 0}h2{font-size:32px;margin-bottom:18px}.gray{background:var(--l)}.vs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}.v{border-top:3px solid var(--o);padding-top:12px}.v b{display:block;font-size:20px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:40px 24px}.g article{background:#fff;padding-bottom:18px}.g img{width:100%;height:280px;object-fit:cover;display:block}.g h3,.g p,.g ul{padding:10px 20px 0}
+.c a.n{display:block;font-size:34px;font-weight:700;color:var(--o)}footer{background:var(--g);color:#fff;text-align:center;padding:24px 0 84px;font-size:14px}.wa{position:fixed;left:16px;bottom:16px;background:#1b7f45;color:#fff;padding:10px 22px;border-radius:30px;z-index:9}
+@media(max-width:760px){.hero,.g,.vs{grid-template-columns:1fr}header img{height:52px}nav{display:none;width:100%;flex-direction:column;gap:8px;padding:12px 0}summary{display:block;cursor:pointer}header:has(details[open]) nav{display:flex}.g img{height:220px}}</style></head><body>
+<header><div class="w"><a href="#"><img src="assets/logo.png" alt="ديزاين &amp; بيلد"></a><details><summary>القائمة</summary></details><button id="languageToggle" type="button" style="border:1px solid #c2822f;background:#fff;padding:7px 13px;cursor:pointer;font-weight:700">English</button><nav><a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#projects">أعمالنا</a><a href="assets/profile.pdf" target="_blank">البروفايل</a><a href="#contact">تواصل معنا</a></nav></div></header>
+<main><div class="w hero"><div><h1>نصمم وننفذ مشروعك</h1><p>ديزاين & بيلد شركة مقاولات عامة، تقدم حلولاً متكاملة في التصميم والتنفيذ للمشاريع السكنية والتجارية والصناعية.</p><a class="b" href="https://wa.me/966555102316" target="_blank" rel="noopener">تواصل عبر واتساب</a><a class="b a" href="assets/profile.pdf" download>تحميل البروفايل</a></div><img src="assets/hero.jpg" alt="تصور لمبنى حديث"></div>
+<section id="about"><div class="w"><h2>من نحن</h2><p>ديزاين & بيلد شركة مقاولات عامة، تقدم حلولاً متكاملة في التصميم والتنفيذ للمشاريع السكنية والتجارية والصناعية. رؤيتنا أن نكون خياراً موثوقاً في تنفيذ المشاريع.</p><div class="vs"><div class="v"><b>الجودة</b><span>عناية بالخامات والتفاصيل</span></div><div class="v"><b>الالتزام</b><span>متابعة مراحل العمل والمواعيد</span></div><div class="v"><b>التكامل</b><span>تصميم وتنفيذ من جهة واحدة</span></div></div></div></section>
+<section id="services" class="gray"><div class="w"><h2>خدماتنا</h2><div class="g"><article><img loading="lazy" src="assets/cladding.jpg" alt="أعمال الكلادينج"><h3>أعمال الكلادينج</h3><p>واجهات وكسوات خارجية للمباني التجارية والإدارية والسكنية بخامات مختارة.</p><ul><li>واجهات كلادينج للمباني</li><li>تكسية المداخل والواجهات</li><li>تنسيق الألوان والتفاصيل المعمارية</li></ul></article><article><img loading="lazy" src="assets/structure.jpg" alt="الستركشر والسوكريت والنوافذ"><h3>الستركشر والسوكريت والنوافذ</h3><p>أعمال إنشائية معدنية وأنظمة واجهات ونوافذ وفق متطلبات المشروع.</p><ul><li>الهياكل المعدنية</li><li>السوكريت والواجهات الزجاجية</li><li>نوافذ وأبواب ألمنيوم</li></ul></article><article><img loading="lazy" src="assets/iron.jpg" alt="أعمال الحدادة"><h3>أعمال الحدادة</h3><p>أعمال معدنية بتصاميم عملية، مع العناية بمتانة اللحام والتشطيب.</p><ul><li>أبواب وبوابات حديد</li><li>سلالم ودرابزين زجاجي</li><li>أعمال الستانلس ستيل</li></ul></article><article><img loading="lazy" src="assets/gypsum.jpg" alt="الجبس بورد والشيبورد"><h3>الجبس بورد والشيبورد</h3><p>أسقف وقواطع وديكورات داخلية تستفيد من المساحة.</p><ul><li>أسقف جبس بورد متعددة المستويات</li><li>قواطع وفواصل داخلية</li><li>تجهيزات وكسوات الشيبورد</li></ul></article><article><img loading="lazy" src="assets/shades.jpg" alt="أعمال المظلات"><h3>أعمال المظلات</h3><p>مظلات للحماية من الشمس والعوامل الجوية بمقاسات حسب الموقع.</p><ul><li>مظلات مواقف السيارات</li><li>مظلات المداخل والساحات</li><li>مظلات قماشية ومعدنية</li></ul></article><article><img loading="lazy" src="assets/hangar.jpg" alt="الهناجر والمستودعات"><h3>الهناجر والمستودعات</h3><p>هناجر ومنشآت معدنية تناسب احتياجات التشغيل والتخزين.</p><ul><li>هياكل معدنية للهناجر</li><li>مستودعات ومبانٍ صناعية</li><li>تغطيات وأسقف معدنية</li></ul></article><article><img loading="lazy" src="assets/majlis.jpg" alt="المجالس الخارجية وقبب المجالس"><h3>المجالس الخارجية وقبب المجالس</h3><p>مساحات ضيافة خارجية تجمع بين الخصوصية والراحة.</p><ul><li>مجالس خارجية مستقلة</li><li>قبب للمجالس</li><li>تشطيبات داخلية وخارجية</li></ul></article><article><img loading="lazy" src="assets/fuel.jpg" alt="أعمال محطات الوقود"><h3>أعمال محطات الوقود</h3><p>حلول متكاملة لمحطات الوقود من المظلات حتى تشطيب المباني الملحقة.</p><ul><li>مظلات المحطات والهياكل المعدنية</li><li>الواجهات والزجاج</li><li>تشطيبات المباني والخدمات</li></ul></article></div><p>الصور المعروضة توضيحية.</p></div></section>
+<section id="projects"><div class="w"><h2>من أعمالنا</h2><div class="sh"><figure><img src="assets/p_lemon.jpg" alt="كلادينج - صيدلية ليمون"><figcaption>كلادينج - صيدلية ليمون</figcaption></figure><figure><img src="assets/p_match.jpg" alt="كلادينج - ماتش"><figcaption>كلادينج - ماتش</figcaption></figure></div><h2 style="margin-top:40px">من عملائنا</h2><div class="cls"><div class="cl">شركة هلو سستم</div><div class="cl">ساسكو</div><div class="cl">العثيم</div><div class="cl">ليمون</div><div class="cl">ماتش</div><div class="cl">اينوك</div></div></div></section>
+<section id="contact"><div class="w c"><h2>تواصل معنا</h2><p>الرقم الرئيسي والواتساب</p><a class="n" dir="ltr" style="text-align:right" href="tel:0555102316">0555102316</a><p>رقم ثانٍ</p><a class="n" dir="ltr" style="text-align:right" href="tel:0537066367">0537066367</a></div></section></main>
+<footer>© 2026 ديزاين &amp; بيلد</footer><a class="wa" href="https://wa.me/966555102316" target="_blank" rel="noopener">واتساب</a>
+<script>document.querySelectorAll('nav a').forEach(a=>a.onclick=()=>document.querySelector('details').open=false)</script><script>
+(()=>{let en=false;const map={
+'من نحن':'About us','خدماتنا':'Our services','أعمالنا':'Our work','البروفايل':'Company profile','تواصل معنا':'Contact us','نصمم وننفذ مشروعك':'We design and deliver your project',
+'ديزاين & بيلد شركة مقاولات عامة، تقدم حلولاً متكاملة في التصميم والتنفيذ للمشاريع السكنية والتجارية والصناعية.':'DESIGN & BUILD is a general contracting company providing integrated design and construction solutions for residential, commercial and industrial projects.',
+'تواصل عبر واتساب':'Contact us on WhatsApp','تحميل البروفايل':'Download company profile','رؤيتنا أن نكون خياراً موثوقاً في تنفيذ المشاريع.':'Our vision is to be a trusted choice for project delivery.','ديزاين & بيلد شركة مقاولات عامة، تقدم حلولاً متكاملة في التصميم والتنفيذ للمشاريع السكنية والتجارية والصناعية. رؤيتنا أن نكون خياراً موثوقاً في تنفيذ المشاريع.':'DESIGN & BUILD is a general contracting company offering integrated design and construction solutions for residential, commercial and industrial projects. Our vision is to be a trusted choice for project delivery.',
+'الجودة':'Quality','عناية بالخامات والتفاصيل':'Careful selection of materials and attention to detail','الالتزام':'Commitment','متابعة مراحل العمل والمواعيد':'Monitoring project stages and schedules','التكامل':'Integration','تصميم وتنفيذ من جهة واحدة':'Design and execution under one team',
+'أعمال الكلادينج':'Cladding works','واجهات وكسوات خارجية للمباني التجارية والإدارية والسكنية بخامات مختارة.':'Exterior façades and cladding for commercial, administrative and residential buildings using selected materials.','واجهات كلادينج للمباني':'Building cladding façades','تكسية المداخل والواجهات':'Entrance and façade cladding','تنسيق الألوان والتفاصيل المعمارية':'Coordination of colors and architectural details',
+'الستركشر والسوكريت والنوافذ':'Steel structures, glazing and windows','أعمال إنشائية معدنية وأنظمة واجهات ونوافذ وفق متطلبات المشروع.':'Steel structural works, façade systems and windows according to project requirements.','الهياكل المعدنية':'Steel structures','السوكريت والواجهات الزجاجية':'Glazing and glass façades','نوافذ وأبواب ألمنيوم':'Aluminium windows and doors',
+'أعمال الحدادة':'Metal works','أعمال معدنية بتصاميم عملية، مع العناية بمتانة اللحام والتشطيب.':'Functional metalwork with attention to welding strength and finishing.','أبواب وبوابات حديد':'Steel doors and gates','سلالم ودرابزين زجاجي':'Stairs and glass railings','أعمال الستانلس ستيل':'Stainless steel works',
+'الجبس بورد والشيبورد':'Gypsum board and chipboard','أسقف وقواطع وديكورات داخلية تستفيد من المساحة.':'Ceilings, partitions and interior features designed to make effective use of space.','أسقف جبس بورد متعددة المستويات':'Multi-level gypsum board ceilings','قواطع وفواصل داخلية':'Interior partitions and dividers','تجهيزات وكسوات الشيبورد':'Chipboard fittings and cladding',
+'أعمال المظلات':'Shade structures','مظلات للحماية من الشمس والعوامل الجوية بمقاسات حسب الموقع.':'Shade structures designed to protect from sunlight and weather, sized to suit each site.','مظلات قماشية ومعدنية':'Fabric and metal shades','مظلات مواقف السيارات':'Car park shades','مظلات المداخل والساحات':'Entrance and courtyard shades',
+'الهناجر والمستودعات':'Hangars and warehouses','هناجر ومنشآت معدنية تناسب احتياجات التشغيل والتخزين.':'Hangars and steel facilities suited to operational and storage needs.','تغطيات وأسقف معدنية':'Metal roofing and coverings','مستودعات ومبانٍ صناعية':'Warehouses and industrial buildings',
+'المجالس الخارجية وقبب المجالس':'Outdoor majlis and majlis domes','مساحات ضيافة خارجية تجمع بين الخصوصية والراحة.':'Outdoor hospitality spaces combining privacy and comfort.','مجالس خارجية مستقلة':'Standalone outdoor majlis','قبب للمجالس':'Majlis domes','تشطيبات داخلية وخارجية':'Interior and exterior finishes',
+'أعمال محطات الوقود':'Fuel station works','حلول متكاملة لمحطات الوقود من المظلات حتى تشطيب المباني الملحقة.':'Integrated fuel station solutions, from canopies to the finishing of ancillary buildings.','مظلات المحطات والهياكل المعدنية':'Station canopies and steel structures','الواجهات والزجاج':'Façades and glazing','تشطيبات المباني والخدمات':'Building and service-area finishes',
+'من أعمالنا':'Selected work','كلادينج - صيدلية ليمون':'Cladding – Lemon Pharmacy','كلادينج - ماتش':'Cladding – Match','من عملائنا':'Our clients','شركة هلو سستم':'Hello System Company','ساسكو':'SASCO','العثيم':'Othaim','ليمون':'Lemon','ماتش':'Match','اينوك':'ENOC',
+'يسعدنا مناقشة احتياجات مشروعكم وتفاصيله.':'We would be pleased to discuss your project requirements and details.','الرقم الرئيسي والواتساب':'Main number and WhatsApp','رقم ثانٍ':'Additional number','المملكة العربية السعودية':'Kingdom of Saudi Arabia','الصور المعروضة توضيحية.':'Images shown are for illustrative purposes.','بروفايل الشركة':'Company profile','القائمة':'Menu','واتساب':'WhatsApp'};
+const originals=new Map();document.querySelectorAll('h1,h2,h3,p,a,li,span,b,figcaption,div').forEach(el=>{if(el.children.length===0){let t=el.textContent.trim();if(map[t])originals.set(el,t)}});
+document.getElementById('languageToggle').addEventListener('click',()=>{en=!en;document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';document.body.style.direction=en?'ltr':'rtl';originals.forEach((ar,el)=>{el.textContent=en?map[ar]:ar});document.getElementById('languageToggle').textContent=en?'العربية':'English';document.querySelector('.wa').style.left=en?'auto':'16px';document.querySelector('.wa').style.right=en?'16px':'auto';});})();
+</script></body></html>
